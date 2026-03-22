@@ -9,8 +9,29 @@ const Projects = () => {
 
   const projects = {
     featured: [
-      {
+       {
         id: 1,
+        title: "Food Ordering App",
+        description:
+          "A dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.",
+        image: health,
+        tags: ["React", "Node.js", "MongoDB"],
+        category: "frontend",
+        liveUrl: "https://food-delivery-frontend-s2l9.onrender.com/",
+        githubUrl: "#",
+        metrics: [
+          { value: "10K+", label: "Monthly Users" },
+          { value: "99.9%", label: "Uptime" },
+          { value: "2.5s", label: "Load Time" },
+        ],
+        highlights: [
+          "Reduced bounce rate by 40%",
+          "Increased conversion by 25%",
+          "Scaled to handle Black Friday traffic",
+        ],
+      },
+      {
+        id: 3,
         title: "Health Event Platform",
         description:
           "A modern healthcare event registration system that provides a seamless experience for users to register for medical conferences, workshops, and healthcare seminars.",
@@ -89,7 +110,7 @@ const Projects = () => {
         ],
       },
       {
-        id: 3,
+        id: 7,
         title: "AI-Powered Analytics Dashboard",
         description:
           "Machine learning insights platform for e-commerce businesses",

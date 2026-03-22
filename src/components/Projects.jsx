@@ -3,6 +3,7 @@ import health from "../assets/health.png";
 import crimeReport from "../assets/crimereport.png";
 import travel from "../assets/project2.c4212019eafb9ec1de5d.png";
 import restaurant from "../assets/project3.44eb7988c5c4cc1d573d.png";
+import Food from "../assets/FoodApp.png";
 
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState("featured");
@@ -14,7 +15,7 @@ const Projects = () => {
         title: "Food Ordering App",
         description:
           "A dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.",
-        image: health,
+        image: Food,
         tags: ["React", "Node.js", "MongoDB"],
         category: "frontend",
         liveUrl: "https://food-delivery-frontend-s2l9.onrender.com/",
